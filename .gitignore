@@ -1,0 +1,9 @@
+libs/
+dist/
+*.jar
+*.ogg
+*.zip
+*.log
+.idea/
+__pycache__/
+base.png
